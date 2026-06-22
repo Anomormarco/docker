@@ -1,0 +1,17 @@
+{
+  "name": "comp",
+  "version": "1.0.0",
+  "description": "MVC microservices with API gateway, auth service, and database service",
+  "main": "index.js",
+  "scripts": {
+    "compose:up": "docker compose up --build",
+    "compose:down": "docker compose down",
+    "dev:gateway": "npm --prefix services/api-gateway run dev",
+    "dev:auth": "npm --prefix services/auth-service run dev",
+    "dev:database": "npm --prefix services/database-service run dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
